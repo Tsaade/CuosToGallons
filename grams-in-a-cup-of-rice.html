@@ -4,18 +4,87 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>How Many Grams in a Cup of Rice? Full Chart & Calculator</title>
-  <meta name="description" content="How many grams in a cup of rice? 1 cup of uncooked white rice = 185 grams. Free calculator and full conversion chart for rice in grams and ounces." />
+  <meta name="description" content="A US kitchen cup of uncooked long-grain white rice is about 185 g. Convert rice cups to grams or grams to cups, with cooked and uncooked reference charts." />
   <link rel="canonical" href="https://www.measureupnow.com/grams-in-a-cup-of-rice" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org", "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "How many grams in a cup of rice?", "acceptedAnswer": { "@type": "Answer", "text": "One cup of uncooked white rice is approximately 185 grams. Brown rice is 190g and cooked white rice is about 195g per cup." } },
-      { "@type": "Question", "name": "How many grams in half a cup of rice?", "acceptedAnswer": { "@type": "Answer", "text": "Half a cup of uncooked white rice is approximately 92 grams." } },
-      { "@type": "Question", "name": "How many grams in a cup of cooked rice?", "acceptedAnswer": { "@type": "Answer", "text": "One cup of cooked white rice is approximately 195 grams." } },
-      { "@type": "Question", "name": "How many grams in a cup of brown rice?", "acceptedAnswer": { "@type": "Answer", "text": "One cup of uncooked brown rice is approximately 190 grams." } }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many grams are in a cup of uncooked rice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One cup of uncooked long-grain white rice is about 185 grams or 6.53 ounces by weight, based on the USDA household measure. Other types of rice and measuring methods can give different weights."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many grams are in half a cup of rice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Half a cup of uncooked long-grain white rice is about 92.5 grams or 3.26 ounces by weight. If you are measuring cooked rice, use a cooked-rice estimate instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many grams are in a cup of cooked rice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One cup of cooked long-grain white rice is about 158 grams, while cooked medium-grain white rice is about 186 grams in the cited USDA records. The actual weight varies with preparation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many grams are in a cup of brown rice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "USDA household measures for uncooked long-grain brown rice and uncooked medium-grain brown rice are about 185 grams and 190 grams per cup respectively. Cooked long-grain brown rice is about 202 grams per cup in the SR28 reference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many cups is 100 grams of uncooked rice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For uncooked long-grain white rice, 100 grams is approximately 0.541 cups: divide 100 by the 185-gram reference weight. Use the selected rice type for other conversions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are a cup of dry rice and a cup of cooked rice equivalent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Cooking changes the grain size and water content. Dry and cooked cups have different reference weights, and these measurements do not establish a universal cooking yield."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a rice cooker cup the same as a US measuring cup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. A standard US measuring cup holds about 236.59 milliliters; check the volume markings or manual for the scoop supplied with your rice cooker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are rice cup weights approximate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Different varieties, measuring techniques and cooking methods affect how much rice fits in a cup. A kitchen scale is the most direct way to measure your actual rice by mass."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do some rice packages give 180 grams per cup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some dry rice labels list 45 grams per quarter cup, which scales to about 180 grams per US nutrition-label cup (240 milliliters). That figure describes a named product and rounded label measure, not all rice or an exact customary cup."
+      }
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -103,6 +172,97 @@
     .footer-bottom a { color: var(--ink-muted); text-decoration: none; }
     .footer-bottom a:hover { color: var(--accent); }
     @media (max-width: 520px) { .calc-row { flex-direction: column; } .calc-btn { width: 100%; } }
+    /* Rice pilot: accessible controls and disclosure navigation, retaining the brand palette. */
+    :root { --accent-dark: #854329; --control-border:#806652; --focus:#2D6A4F; --error:#8D2727; }
+    html { scroll-padding-top: 1rem; }
+    header { position: relative; }
+    .skip-link { position:absolute; left: 1rem; top: 0; z-index: 300; transform: translateY(-150%); background:var(--ink); color:white; padding:.75rem 1rem; border-radius:6px; }
+    .skip-link:focus { transform: none; }
+    :where(a,button,input,select,[tabindex]):focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .site-name, .site-name-footer, .quick-card .q-num, .related-links a, .tip strong, .nav-cat-btn, .nav-dropdown a { color:var(--accent-dark); }
+    .header-top { gap:.5rem; align-items:center; }
+    .logo-wrap { min-width:0; align-items:center; }
+    .site-name { white-space:normal; overflow-wrap:anywhere; }
+    .hamburger { min-width:44px; min-height:44px; align-items:center; justify-content:center; }
+    .hamburger span { background:var(--accent-dark); }
+    .nav-cat-btn { min-height:44px; min-width:90px; width:auto; padding:.35rem .65rem; font-size:.8rem; border-color:var(--control-border); white-space:normal; }
+    .nav-cat-btn:hover, .nav-cat-btn[aria-expanded=true], .nav-dropdown a.active { background:var(--accent-dark); color:#fff; }
+    .nav-dropdown a { min-height:44px; display:flex; align-items:center; font-size:.8rem; white-space:normal; overflow-wrap:anywhere; }
+    .nav-dropdown { max-width:min(220px, calc(100vw - 3rem)); min-width:min(190px,calc(100vw - 3rem)); }
+    .nav-category:last-child .nav-dropdown, .nav-category:nth-last-child(2) .nav-dropdown { left:auto; right:0; }
+    .nav-category { min-width:0; }
+    .nav-wrap { gap:.4rem; }
+    .answer-box { background:var(--accent-dark); max-width:100%; padding:1.25rem clamp(.75rem,5vw,2.5rem); }
+    .answer-box .label { opacity:1; }
+    .assumption-note { max-width:640px; margin:1rem auto 0; }
+    .quick-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%, 140px),1fr)); }
+    .quick-card { min-width:0; }
+    .calc-box { padding:clamp(1rem,4vw,1.75rem); }
+    .calc-row { display:grid; grid-template-columns:minmax(0,1fr); align-items:start; gap:1rem; }
+    .calc-group { min-width:0; }
+    .calc-group input,.calc-group select { width:100%; min-width:0; min-height:44px; border:1px solid var(--control-border); outline-offset:3px; font-size:1rem; }
+    .calc-group input:focus,.calc-group select:focus { border-color:var(--focus); outline:3px solid var(--focus); }
+    .calc-group label { font-size:.95rem; color:var(--ink); font-weight:500; }
+    .calc-group input[aria-invalid=true], .calc-group select[aria-invalid=true] { border:2px solid var(--error); }
+    .calc-btn { background:var(--accent-dark); min-height:44px; min-width:44px; justify-self:start; font-size:1rem; }
+    .calc-btn:hover { background:#6C3420; opacity:1; }
+    .calculator-help,.field-help { font-size:.9rem; color:var(--ink-muted); margin:0; overflow-wrap:anywhere; }
+    .calc-result { display:block; background:var(--cream); color:var(--ink); border:1px solid var(--control-border); overflow-wrap:anywhere; }
+    .calc-result.has-result { background:var(--green-light); color:var(--green); border-color:var(--green); }
+    .calc-result.is-error { background:#FFF2F2; color:var(--error); border:2px solid var(--error); }
+    #resultSources { display:flex; flex-direction:column; gap:.25rem; margin-top:.5rem; }
+    #resultSources:empty { margin:0; }
+    #resultSources a,.reference-list a,.table-wrap a { color:var(--accent-dark); text-decoration:underline; overflow-wrap:anywhere; }
+    #resultSources a { min-height:44px; display:flex; align-items:center; }
+    .table-wrap { max-width:100%; overflow-x:auto; border-radius:8px; }
+    .table-wrap table { min-width:100%; }
+    .table-wrap caption { text-align:left; font-size:.95rem; color:var(--ink-muted); padding:.5rem 0; caption-side:top; }
+    .table-wrap tbody th { text-align:left; padding:10px 14px; border-bottom:1px solid var(--border); font-weight:500; color:var(--ink); }
+    .table-wrap .highlight-row :is(th,td) { background:var(--accent-light)!important; color:var(--accent-dark); font-weight:700; }
+    .table-wrap td,.table-wrap th { overflow-wrap:normal; }
+    .reference-list, .measure-list { padding-left:1.4rem; color:var(--ink-muted); margin-bottom:1rem; }
+    .reference-list li,.measure-list li { margin-bottom:.65rem; overflow-wrap:anywhere; }
+    .related-links a { min-height:44px; white-space:normal; overflow-wrap:anywhere; display:inline-flex; align-items:center; }
+    .footer-inner { gap:1.5rem; }
+    .footer-bottom { overflow-wrap:anywhere; }
+    .ad-slot { color:#5E5E5E; }
+    [hidden] { display:none!important; }
+    @media (max-width:600px) {
+      body { overflow-x:visible; }
+      .nav-wrap.open { display:flex; }
+      .nav-dropdown { max-width:100%; width:100%; min-width:0; position:static; }
+      .nav-category { width:100%; }
+      .header-top { padding:.65rem 1rem; }
+      .logo-wrap { gap:.4rem; }
+      .logo-icon { width:52px; height:52px; }
+      .site-name { font-size:1.25rem; padding-bottom:0; }
+      .quick-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%, 130px),1fr)); }
+      .calc-btn { width:100%; }
+      main { padding:1.5rem 1rem 3rem; }
+    }
+    html:not(.rice-js) .hamburger { display:none; }
+    html:not(.rice-js) .nav-wrap { display:flex; align-items:stretch; }
+    html:not(.rice-js) .nav-cat-btn { cursor:default; }
+    html:not(.rice-js) .nav-dropdown { display:flex; flex-direction:column; position:static; box-shadow:none; max-width:100%; }
+    .nav-nojs-title { display:none; }
+    html:not(.rice-js) .nav-cat-btn { display:none; }
+    html:not(.rice-js) .nav-nojs-title { display:block; font-weight:700; color:var(--accent-dark); }
+    .table-wrap a { display:inline-block; padding:.25rem 0; }
+    .hero a, main p a { color:var(--accent-dark); text-decoration:underline; }
+    body { overflow-wrap:anywhere; }
+    .answer-box .number { overflow-wrap:anywhere; }
+    .skip-link { max-width:calc(100% - 2rem); white-space:normal; }
+    .footer-inner > *, .footer-bottom > * { min-width:0; max-width:100%; }
+    .calc-btn { white-space:normal; max-width:100%; }
+    /* Native select semantics retained; explicit styling avoids WebKit's short default control. */
+    .calc-group select {
+      -webkit-appearance:none; appearance:none; height:max(44px,3rem);
+      padding-right:2.5rem;
+      background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);
+      background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;
+      background-size:6px 6px,6px 6px; background-repeat:no-repeat;
+      text-overflow:ellipsis;
+    }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CMNCV4Y3ZY"></script>
   <script>
@@ -113,6 +273,7 @@
   </script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
   <div class="header-top">
     <a href="/" class="logo-wrap">
@@ -131,14 +292,14 @@
       </svg>
       <span class="site-name">MeasureUpNow</span>
     </a>
-    <button class="hamburger" onclick="toggleNav()" aria-label="Toggle navigation">
+    <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span><span></span>
     </button>
   </div>
-  <div class="nav-wrap" id="main-nav">
+  <nav class="nav-wrap" id="main-nav" aria-label="Kitchen converters">
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">🥛 Cups</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-1">🥛 Cups</button><span class="nav-nojs-title">🥛 Cups</span>
+      <div class="nav-dropdown" id="rice-nav-1">
         <a href="/cups-to-gallons">Cups → Gallons</a>
         <a href="/cups-in-a-quart">Cups → Quarts</a>
         <a href="/cups-in-a-pint">Cups → Pints</a>
@@ -147,8 +308,8 @@
       </div>
     </div>
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">⚖️ Ounces</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-2">⚖️ Ounces</button><span class="nav-nojs-title">⚖️ Ounces</span>
+      <div class="nav-dropdown" id="rice-nav-2">
         <a href="/ounces-in-a-cup">Ounces → Cups</a>
         <a href="/ounces-in-a-cup-of-water">Oz in Cup Water</a>
         <a href="/ounces-in-a-pint">Oz → Pints</a>
@@ -159,8 +320,8 @@
       </div>
     </div>
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">📏 Grams</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-3">📏 Grams</button><span class="nav-nojs-title">📏 Grams</span>
+      <div class="nav-dropdown" id="rice-nav-3">
         <a href="/grams-in-a-cup">Grams → Cups</a>
         <a href="/grams-in-a-tablespoon">Grams → Tbsp</a>
         <a href="/grams-to-ounces">Grams → Oz</a>
@@ -168,21 +329,21 @@
         <a href="/grams-in-a-cup-of-flour">Flour → Grams</a>
         <a href="/grams-in-a-cup-of-butter">Butter → Grams</a>
         <a href="/grams-in-a-cup-of-honey">Honey → Grams</a>
-        <a href="/grams-in-a-cup-of-rice" class="active">Rice → Grams</a>
+        <a href="/grams-in-a-cup-of-rice" class="active" aria-current="page">Rice → Grams</a>
         <a href="/grams-in-a-cup-of-oats">Oats → Grams</a>
       </div>
     </div>
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">💧 Milliliters</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-4">💧 Milliliters</button><span class="nav-nojs-title">💧 Milliliters</span>
+      <div class="nav-dropdown" id="rice-nav-4">
         <a href="/ml-in-a-cup">ml → Cups</a>
         <a href="/ml-in-a-teaspoon">ml → Tsp</a>
         <a href="/ml-in-a-tablespoon">ml → Tbsp</a>
       </div>
     </div>
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">🧈 Butter</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-5">🧈 Butter</button><span class="nav-nojs-title">🧈 Butter</span>
+      <div class="nav-dropdown" id="rice-nav-5">
         <a href="/butter-sticks-to-cups">Butter → Cups</a>
         <a href="/grams-in-a-cup-of-butter">Butter → Grams</a>
         <a href="/grams-in-a-cup-of-honey">Honey → Grams</a>
@@ -191,15 +352,15 @@
       </div>
     </div>
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">🌡️ Temp</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-6">🌡️ Temp</button><span class="nav-nojs-title">🌡️ Temp</span>
+      <div class="nav-dropdown" id="rice-nav-6">
         <a href="/celsius-to-fahrenheit">°C → °F</a>
         <a href="/fahrenheit-to-celsius">°F → °C</a>
       </div>
     </div>
     <div class="nav-category">
-      <button class="nav-cat-btn" onclick="toggleCat(this)">⚗️ More</button>
-      <div class="nav-dropdown">
+      <button class="nav-cat-btn" type="button" aria-expanded="false" aria-controls="rice-nav-7">⚗️ More</button><span class="nav-nojs-title">⚗️ More</span>
+      <div class="nav-dropdown" id="rice-nav-7">
         <a href="/teaspoons-in-a-tablespoon">Tsp → Tbsp</a>
         <a href="/liters-in-a-gallon">Liters → Gallons</a>
         <a href="/tablespoons-in-a-gallon">Tbsp → Gallons</a>
@@ -207,120 +368,142 @@
         <a href="/kilograms-to-pounds">kg → Lbs</a>
       </div>
     </div>
-  </div>
+  </nav>
 </header>
 
 <div style="display:flex; justify-content:center; padding: 1rem 1.5rem 0;">
   <div class="ad-slot ad-top">ADVERTISEMENT</div>
 </div>
 
-<main>
+<main id="main-content" tabindex="-1">
   <div class="hero">
     <h1>How Many Grams in a Cup of Rice?</h1>
-    <div class="answer-box">
-      <span class="number">185g</span>
-      <span class="label">per cup of uncooked white rice</span>
-    </div>
-    <p class="hero-sub">One cup of uncooked white rice is approximately <strong>185 grams</strong>. Brown rice is 190g and cooked rice is about 195g per cup. Use the chart and calculator below for any amount.</p>
+    <div class="answer-box"><span class="number">≈185 g</span><span class="label">per cup of uncooked long-grain white rice — USDA household measure</span></div>
+    <p class="hero-sub">About 185 g per cup of uncooked long-grain white rice (6.53 oz by weight), using the USDA household-measure estimate. For cooked long-grain white rice, the estimate is about 158 g per cup. Select the rice type and whether you are measuring it before or after cooking.</p>
+    <p class="assumption-note">The USDA figures are estimates for named household measures, not laboratory density measurements. A standard US measuring cup holds about 236.59 mL. The separately listed package-label examples use the 240 mL US nutrition-label cup. Your actual rice weight depends on the product, measuring cup and preparation.</p>
+    <p><a href="#source-usda-white" style="color:var(--accent-dark)">USDA reference for the headline estimate</a></p>
   </div>
-
   <div class="quick-grid">
-    <div class="quick-card"><span class="q-num">185g</span><span class="q-label">white rice (uncooked)</span></div>
-    <div class="quick-card"><span class="q-num">190g</span><span class="q-label">brown rice (uncooked)</span></div>
-    <div class="quick-card"><span class="q-num">195g</span><span class="q-label">white rice (cooked)</span></div>
-    <div class="quick-card"><span class="q-num">93g</span><span class="q-label">½ cup white rice</span></div>
+    <div class="quick-card"><span class="q-num">≈185 g</span><span class="q-label">Uncooked long-grain white, 1 cup — USDA household measure</span></div>
+    <div class="quick-card"><span class="q-num">≈158 g</span><span class="q-label">Cooked long-grain white, 1 cup — USDA household measure</span></div>
+    <div class="quick-card"><span class="q-num">≈202 g</span><span class="q-label">Cooked long-grain brown, 1 cup — USDA household measure</span></div>
+    <div class="quick-card"><span class="q-num">≈92.5 g</span><span class="q-label">Uncooked long-grain white, 1/2 cup — USDA household measure</span></div>
   </div>
-
-  <div class="calc-box">
-    <h2>Rice Grams Calculator</h2>
-    <div class="calc-row">
-      <div class="calc-group">
-        <label for="qtyInput">Amount (cups)</label>
-        <input type="number" id="qtyInput" placeholder="e.g. 2" min="0" step="any" />
+  <section class="calc-box" aria-labelledby="calculator-heading">
+    <h2 id="calculator-heading">Rice Cups to Grams Calculator</h2>
+    <p class="calculator-help">Choose the rice type and whether you&#x27;re measuring it before or after cooking. Switch to Grams → cups if your recipe gives grams instead. Enter a decimal (0.5) or fraction (1/2). Mass ounces are not fluid ounces.</p>
+    <noscript><p>The interactive calculator requires JavaScript. Use the reference tables below to look up rice weights.</p></noscript>
+    <form id="riceForm" novalidate hidden>
+      <div class="calc-row">
+        <div class="calc-group">
+          <label for="riceDirection">Conversion direction</label>
+          <select id="riceDirection"><option value="forward">Cups → grams &amp; ounces</option><option value="reverse">Grams → cups</option></select>
+        </div>
+        <div class="calc-group">
+          <label for="riceType">Rice type and preparation</label>
+          <select id="riceType" aria-describedby="riceBasis">
+            <optgroup label="USDA household-measure estimates">
+              <option value="white-long-raw">White rice, long-grain — uncooked (USDA)</option>
+              <option value="white-long-cooked">White rice, long-grain — cooked (USDA)</option>
+              <option value="white-medium-cooked">White rice, medium-grain — cooked (USDA)</option>
+              <option value="brown-long-raw">Brown rice, long-grain — uncooked (USDA)</option>
+              <option value="brown-medium-raw">Brown rice, medium-grain — uncooked (USDA)</option>
+              <option value="brown-long-cooked">Brown rice, long-grain — cooked (USDA)</option>
+              <option value="brown-medium-cooked">Brown rice, medium-grain — cooked (USDA)</option>
+              <option value="wild-raw">Wild rice — uncooked (USDA)</option>
+            </optgroup>
+            <optgroup label="Package-label examples (240 mL US nutrition-label cup)">
+              <option value="jasmine-label">White jasmine rice — uncooked (Lundberg bulk label example)</option>
+              <option value="basmati-label">White basmati rice — uncooked (Lundberg bulk label example)</option>
+              <option value="arborio-label">Arborio rice — uncooked (Roland 72450 / 4Sisters label examples)</option>
+            </optgroup>
+          </select>
+          <p id="riceBasis" class="field-help">White rice, long-grain — uncooked (USDA): USDA household-measure estimate; actual rice mass varies.</p>
+        </div>
+        <div class="calc-group">
+          <label id="qty-label" for="qtyInput">Amount (cups)</label>
+          <input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" id="qtyInput" aria-describedby="qty-help riceBasis" placeholder="e.g. 0.5 or 1/2">
+          <p id="qty-help" class="field-help">Enter cups as a decimal or fraction (e.g. 0.5, 1/2 or 1 1/2). Use a decimal point, not a comma.</p>
+        </div>
+        <button class="calc-btn" type="submit">Convert</button>
       </div>
-      <div class="calc-group">
-        <label for="riceType">Type of Rice</label>
-        <select id="riceType">
-          <option value="185">White rice (uncooked)</option>
-          <option value="190">Brown rice (uncooked)</option>
-          <option value="195">White rice (cooked)</option>
-          <option value="185">Jasmine rice (uncooked)</option>
-          <option value="185">Basmati rice (uncooked)</option>
-          <option value="185">Long grain rice (uncooked)</option>
-          <option value="170">Wild rice (uncooked)</option>
-          <option value="200">Arborio/risotto rice</option>
-        </select>
-      </div>
-      <button class="calc-btn" onclick="calculate()">Convert</button>
-    </div>
-    <div class="calc-result" id="calcResult"></div>
-  </div>
-
+      <div class="calc-result" id="calcResult"><div role="status" aria-live="polite" aria-atomic="true" id="calcMessage">Enter an amount and select Convert.</div><div id="resultSources"></div></div>
+    </form>
+  </section>
   <div class="ad-slot ad-mid">ADVERTISEMENT</div>
-
-  <h2>White Rice — Cups to Grams Chart</h2>
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>Cups</th><th>Grams</th><th>Ounces</th><th>Servings</th></tr></thead>
-      <tbody>
-        <tr><td>¼ cup</td><td>46g</td><td>1.6 oz</td><td>1 serving</td></tr>
-        <tr><td>½ cup</td><td>93g</td><td>3.3 oz</td><td>2 servings</td></tr>
-        <tr><td>¾ cup</td><td>139g</td><td>4.9 oz</td><td>3 servings</td></tr>
-        <tr class="highlight-row"><td>1 cup</td><td>185g</td><td>6.5 oz</td><td>4 servings</td></tr>
-        <tr><td>1½ cups</td><td>278g</td><td>9.8 oz</td><td>6 servings</td></tr>
-        <tr><td>2 cups</td><td>370g</td><td>13.1 oz</td><td>8 servings</td></tr>
-        <tr><td>3 cups</td><td>555g</td><td>19.6 oz</td><td>12 servings</td></tr>
-      </tbody>
-    </table>
+  <h2 id="chart-a">Uncooked long-grain white rice — cups to grams and weight ounces  </h2>
+  <div class="table-wrap" role="region" tabindex="0" aria-labelledby="chart-a">
+    <table><caption>Estimated quantities using USDA&#x27;s 185 g household cup; gram/ounce displays follow the calculator rounding policy.</caption>
+      <thead><tr><th scope="col">Cups</th><th scope="col">Approx. grams</th><th scope="col">Approx. oz (weight)</th></tr></thead><tbody>
+        <tr><th scope="row">1/8</th><td>23.1</td><td>0.82</td></tr>
+        <tr><th scope="row">1/4</th><td>46.3</td><td>1.63</td></tr>
+        <tr><th scope="row">1/3</th><td>61.7</td><td>2.18</td></tr>
+        <tr><th scope="row">1/2</th><td>92.5</td><td>3.26</td></tr>
+        <tr><th scope="row">2/3</th><td>123.3</td><td>4.35</td></tr>
+        <tr><th scope="row">3/4</th><td>138.8</td><td>4.89</td></tr>
+        <tr class="highlight-row"><th scope="row">1 (reference)</th><td>185</td><td>6.53</td></tr>
+        <tr><th scope="row">1 1/2</th><td>277.5</td><td>9.79</td></tr>
+        <tr><th scope="row">2</th><td>370</td><td>13.05</td></tr>
+        <tr><th scope="row">3</th><td>555</td><td>19.58</td></tr>
+      </tbody></table>
   </div>
-
-  <div class="tip"><strong>Cooking tip:</strong> 1 cup of uncooked rice makes about 3 cups of cooked rice. So 1 cup uncooked feeds about 4 people as a side dish!</div>
-
-  <h2>All Rice Types — 1 Cup in Grams</h2>
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>Rice Type</th><th>1 Cup (g)</th><th>½ Cup (g)</th><th>Notes</th></tr></thead>
-      <tbody>
-        <tr class="highlight-row"><td>White rice (uncooked)</td><td>185g</td><td>93g</td><td>Most common</td></tr>
-        <tr><td>Brown rice (uncooked)</td><td>190g</td><td>95g</td><td>More fiber</td></tr>
-        <tr><td>White rice (cooked)</td><td>195g</td><td>98g</td><td>After cooking</td></tr>
-        <tr><td>Brown rice (cooked)</td><td>195g</td><td>98g</td><td>After cooking</td></tr>
-        <tr><td>Jasmine rice</td><td>185g</td><td>93g</td><td>Thai variety</td></tr>
-        <tr><td>Basmati rice</td><td>185g</td><td>93g</td><td>Indian variety</td></tr>
-        <tr><td>Wild rice</td><td>170g</td><td>85g</td><td>Lighter grain</td></tr>
-        <tr><td>Arborio/Risotto rice</td><td>200g</td><td>100g</td><td>Denser grain</td></tr>
-      </tbody>
-    </table>
+<p>Source: <a href="#source-usda-white">USDA Table 9</a> and <a href="#source-nist-mass">NIST mass conversion tables</a>.</p>
+<h2>How to use the result in your kitchen</h2>
+<p>Imagine a recipe calls for half a cup of dry long-grain white rice, but you prefer to use a scale. Select uncooked long-grain white and enter 1/2. The reference estimate is 92.5 g. Set an empty bowl on the scale, tare it to zero, and weigh the rice before rinsing or cooking.</p>
+<p>If you are measuring rice that is already cooked, select the cooked entry instead. For instance, half a cup of cooked long-grain white rice is about 79 g using the USDA reference. Do not use the uncooked factor to weigh leftovers.</p>
+<h2>Why cooked and uncooked rice differ</h2>
+<p>Dry grains absorb water and change size during cooking. The weight of a cup consequently depends on grain variety, water absorption and how tightly the grains fill the cup. The reference weights of a dry cup and a cooked cup describe two different samples; they do not tell you how much cooked rice one dry cup will produce. Use the recipe or package cooking instructions when you need a yield estimate.</p>
+<h2>Measuring consistently</h2>
+<ul class="measure-list"><li>Use a standardized measuring cup instead of a mug or the scoop included with a rice cooker unless its volume is known. A metric cup may be larger than a US measuring cup.</li><li>For uncooked rice, fill a level cup without pressing the grains down. Weigh before rinsing or soaking.</li><li>For cooked rice, use a consistent preparation and do not pack grains into the cup. If you need a precise quantity, weigh the actual cooked rice.</li><li>For a specific jasmine, basmati or Arborio product, use its own package weight/volume information if available. Product labels are rounded estimates; the listed examples may not match a different brand.</li></ul>
+  <h2 id="chart-b">Rice types — household cup reference estimates (USDA)  </h2>
+  <div class="table-wrap" role="region" tabindex="0" aria-labelledby="chart-b">
+    <table><caption>One cup and half a cup of the reported household measure; not a universal mass or cooked yield.</caption>
+      <thead><tr><th scope="col">Rice type and state</th><th scope="col">Approx. 1 cup (g)</th><th scope="col">Approx. 1/2 cup (g)</th><th scope="col">Approx. 1 cup (oz weight)</th><th scope="col">Reference</th></tr></thead><tbody>
+        <tr><th scope="row">White long-grain, uncooked</th><td>185</td><td>92.5</td><td>6.53</td><td><a href="#source-usda-white">USDA Table 9</a> #635</td></tr>
+        <tr><th scope="row">White long-grain, cooked</th><td>158</td><td>79</td><td>5.57</td><td><a href="#source-usda-white">USDA Table 9</a> #636</td></tr>
+        <tr><th scope="row">White medium-grain, cooked</th><td>186</td><td>93</td><td>6.56</td><td><a href="#source-usda-sr28">USDA SR28</a> 20051</td></tr>
+        <tr><th scope="row">Brown long-grain, uncooked</th><td>185</td><td>92.5</td><td>6.53</td><td><a href="#source-usda-sr28">USDA SR28</a> 20036</td></tr>
+        <tr><th scope="row">Brown medium-grain, uncooked</th><td>190</td><td>95</td><td>6.7</td><td><a href="#source-usda-sr28">USDA SR28</a> 20040</td></tr>
+        <tr><th scope="row">Brown long-grain, cooked</th><td>202</td><td>101</td><td>7.13</td><td><a href="#source-usda-sr28">USDA SR28</a> 20037</td></tr>
+        <tr><th scope="row">Brown medium-grain, cooked</th><td>195</td><td>97.5</td><td>6.88</td><td><a href="#source-usda-sr28">USDA SR28</a> 20041</td></tr>
+        <tr><th scope="row">Wild rice, uncooked</th><td>160</td><td>80</td><td>5.64</td><td><a href="#source-usda-sr28">USDA SR28</a> 20088</td></tr>
+      </tbody></table>
   </div>
-
-  <div class="tip"><strong>Pro tip:</strong> Always use a kitchen scale for precise rice measurements — especially for risotto and sushi rice where the exact ratio matters!</div>
-
+  <h2 id="chart-c">Package-label examples for dry rice (verified named products)  </h2>
+  <div class="table-wrap" role="region" tabindex="0" aria-labelledby="chart-c">
+    <table><caption>Scaled from 45 g per 1/4 US nutrition-label cup (240 mL); brand-specific rounded figures, not independently validated customary-cup weights.</caption>
+      <thead><tr><th scope="col">Dry rice example</th><th scope="col">Approx. 1 label cup (g)</th><th scope="col">Approx. 1/2 label cup (g)</th><th scope="col">Approx. 1 label cup (oz weight)</th><th scope="col">Reference</th></tr></thead><tbody>
+        <tr><th scope="row">White jasmine (Lundberg bulk)</th><td>180</td><td>90</td><td>6.35</td><td><a href="#source-lundberg">Lundberg bulk rice</a></td></tr>
+        <tr><th scope="row">White basmati (Lundberg bulk)</th><td>180</td><td>90</td><td>6.35</td><td><a href="#source-lundberg">Lundberg bulk rice</a></td></tr>
+        <tr><th scope="row">Arborio (Roland 72450 / 4Sisters)</th><td>180</td><td>90</td><td>6.35</td><td><a href="#source-roland">Roland 72450</a> / <a href="#source-4sisters">4Sisters</a></td></tr>
+      </tbody></table>
+  </div>
+<p>These are examples from named products. Check the label on your own package or weigh the rice if you need a more precise result. See <a href="#source-fda-cup">FDA household measures</a>.</p>
+  <h2>Where these numbers come from</h2>
+  <p>USDA household-measure records provide named raw and cooked rice weights. The package-label examples are scaled from a stated quarter cup, not a measurement of every rice variety. The exact gram-to-ounce conversion comes from NIST. Sources are linked below so you can check the assumptions.</p>
+  <ul class="reference-list">
+    <li id="source-usda-white"><a href="https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=56">USDA — Nutritive Value of Foods, Table 9 (white long-grain rice)</a></li>
+    <li id="source-usda-sr28"><a href="https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf">USDA — Standard Reference Release 28, cereal grains and pasta (2015)</a></li>
+    <li id="source-nist-volume"><a href="https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf">NIST — Handbook 44, measurement tables (2026)</a></li>
+    <li id="source-nist-mass"><a href="https://www.nist.gov/system/files/documents/2024/01/14/NIST%20HB%2044%202024%20Appendix%20C%20General%20Tables%20of%20Units%20of%20Measurement.pdf#page=20">NIST — Handbook 44, mass conversion tables</a></li>
+    <li id="source-fda-cup"><a href="https://www.fda.gov/media/133699/download#page=5">FDA — Food labeling guidance, household measures</a></li>
+    <li id="source-lundberg"><a href="https://www.lundberg.com/pages/bulk-rice">Lundberg Family Farms — bulk white jasmine and basmati rice</a></li>
+    <li id="source-roland"><a href="https://www.rolandfoods.com/product/72450-arborio-rice">Roland Foods — Arborio rice (SKU 72450), nutrition facts</a></li>
+    <li id="source-4sisters"><a href="https://www.4sistersrice.com/products/arborio-rice">4Sisters — Authentic Arborio rice, nutrition facts</a></li>
+  </ul>
   <div class="ad-slot ad-bottom">ADVERTISEMENT</div>
-
   <h2>Frequently Asked Questions</h2>
-  <div class="faq-item">
-    <p class="faq-q">How many grams in a cup of rice?</p>
-    <p class="faq-a">One cup of uncooked white rice is approximately 185 grams. Brown rice is 190g and cooked white rice is about 195g per cup.</p>
-  </div>
-  <div class="faq-item">
-    <p class="faq-q">How many grams in half a cup of rice?</p>
-    <p class="faq-a">Half a cup of uncooked white rice is approximately 93 grams.</p>
-  </div>
-  <div class="faq-item">
-    <p class="faq-q">How many grams in a cup of cooked rice?</p>
-    <p class="faq-a">One cup of cooked white rice is approximately 195 grams.</p>
-  </div>
-  <div class="faq-item">
-    <p class="faq-q">How many servings is 1 cup of rice?</p>
-    <p class="faq-a">One cup of uncooked rice makes about 3 cups of cooked rice, which serves approximately 4 people as a side dish.</p>
-  </div>
-  <div class="faq-item">
-    <p class="faq-q">How many grams in a cup of brown rice?</p>
-    <p class="faq-a">One cup of uncooked brown rice is approximately 190 grams, slightly more than white rice.</p>
-  </div>
-
+  <div class="faq-item"><h3 class="faq-q">How many grams are in a cup of uncooked rice?</h3><p class="faq-a">One cup of uncooked long-grain white rice is about 185 grams or 6.53 ounces by weight, based on the USDA household measure. Other types of rice and measuring methods can give different weights.</p></div>
+  <div class="faq-item"><h3 class="faq-q">How many grams are in half a cup of rice?</h3><p class="faq-a">Half a cup of uncooked long-grain white rice is about 92.5 grams or 3.26 ounces by weight. If you are measuring cooked rice, use a cooked-rice estimate instead.</p></div>
+  <div class="faq-item"><h3 class="faq-q">How many grams are in a cup of cooked rice?</h3><p class="faq-a">One cup of cooked long-grain white rice is about 158 grams, while cooked medium-grain white rice is about 186 grams in the cited USDA records. The actual weight varies with preparation.</p></div>
+  <div class="faq-item"><h3 class="faq-q">How many grams are in a cup of brown rice?</h3><p class="faq-a">USDA household measures for uncooked long-grain brown rice and uncooked medium-grain brown rice are about 185 grams and 190 grams per cup respectively. Cooked long-grain brown rice is about 202 grams per cup in the SR28 reference.</p></div>
+  <div class="faq-item"><h3 class="faq-q">How many cups is 100 grams of uncooked rice?</h3><p class="faq-a">For uncooked long-grain white rice, 100 grams is approximately 0.541 cups: divide 100 by the 185-gram reference weight. Use the selected rice type for other conversions.</p></div>
+  <div class="faq-item"><h3 class="faq-q">Are a cup of dry rice and a cup of cooked rice equivalent?</h3><p class="faq-a">No. Cooking changes the grain size and water content. Dry and cooked cups have different reference weights, and these measurements do not establish a universal cooking yield.</p></div>
+  <div class="faq-item"><h3 class="faq-q">Is a rice cooker cup the same as a US measuring cup?</h3><p class="faq-a">Not necessarily. A standard US measuring cup holds about 236.59 milliliters; check the volume markings or manual for the scoop supplied with your rice cooker.</p></div>
+  <div class="faq-item"><h3 class="faq-q">Why are rice cup weights approximate?</h3><p class="faq-a">Different varieties, measuring techniques and cooking methods affect how much rice fits in a cup. A kitchen scale is the most direct way to measure your actual rice by mass.</p></div>
+  <div class="faq-item"><h3 class="faq-q">Why do some rice packages give 180 grams per cup?</h3><p class="faq-a">Some dry rice labels list 45 grams per quarter cup, which scales to about 180 grams per US nutrition-label cup (240 milliliters). That figure describes a named product and rounded label measure, not all rice or an exact customary cup.</p></div>
   <div class="related-links">
-    <h3>More Kitchen Converters</h3>
+    <h2 style="margin-top:0">More Kitchen Converters</h2>
     <a href="/grams-in-a-cup-of-flour">Flour → Grams</a>
     <a href="/grams-in-a-cup-of-sugar">Sugar → Grams</a>
     <a href="/grams-in-a-cup-of-honey">Honey → Grams</a>
@@ -339,7 +522,7 @@
       <p>Free kitchen measurement converters for home cooks and bakers worldwide.</p>
     </div>
     <div class="footer-links">
-      <h4>Converters</h4>
+      <h2 style="font:inherit;font-weight:600;margin:0 0 .75rem">Converters</h2>
       <a href="/cups-to-gallons">Cups → Gallons</a>
       <a href="/grams-in-a-cup">Grams → Cups</a>
       <a href="/ounces-in-a-cup">Ounces → Cups</a>
@@ -353,41 +536,475 @@
   </div>
 </footer>
 
+<script type="application/json" id="rice-data">
+{
+  "version": "rice-pilot-v1",
+  "defaultId": "white-long-raw",
+  "gramsPerMassOunce": 28.349523125,
+  "usCustomaryCupMl": 236.5882365,
+  "usNutritionLabelCupMl": 240,
+  "groups": [
+    {
+      "label": "USDA household-measure estimates",
+      "options": [
+        {
+          "id": "white-long-raw",
+          "label": "White rice, long-grain — uncooked (USDA)",
+          "state": "uncooked",
+          "grain": "white-long",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 185,
+          "gramsPerReferenceCup": 185,
+          "sourceIds": [
+            "R09"
+          ],
+          "sourceAnchors": [
+            "source-usda-white"
+          ],
+          "sourceLocator": "R09 #635, regular enriched long grain, raw; default.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=56"
+          ]
+        },
+        {
+          "id": "white-long-cooked",
+          "label": "White rice, long-grain — cooked (USDA)",
+          "state": "cooked",
+          "grain": "white-long",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 158,
+          "gramsPerReferenceCup": 158,
+          "sourceIds": [
+            "R09"
+          ],
+          "sourceAnchors": [
+            "source-usda-white"
+          ],
+          "sourceLocator": "R09 #636.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=56"
+          ]
+        },
+        {
+          "id": "white-medium-cooked",
+          "label": "White rice, medium-grain — cooked (USDA)",
+          "state": "cooked",
+          "grain": "white-medium",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 186,
+          "gramsPerReferenceCup": 186,
+          "sourceIds": [
+            "R19"
+          ],
+          "sourceAnchors": [
+            "source-usda-sr28"
+          ],
+          "sourceLocator": "R19 NDB 20051.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf"
+          ]
+        },
+        {
+          "id": "brown-long-raw",
+          "label": "Brown rice, long-grain — uncooked (USDA)",
+          "state": "uncooked",
+          "grain": "brown-long",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 185,
+          "gramsPerReferenceCup": 185,
+          "sourceIds": [
+            "R19"
+          ],
+          "sourceAnchors": [
+            "source-usda-sr28"
+          ],
+          "sourceLocator": "R19 NDB 20036.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf"
+          ]
+        },
+        {
+          "id": "brown-medium-raw",
+          "label": "Brown rice, medium-grain — uncooked (USDA)",
+          "state": "uncooked",
+          "grain": "brown-medium",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 190,
+          "gramsPerReferenceCup": 190,
+          "sourceIds": [
+            "R19"
+          ],
+          "sourceAnchors": [
+            "source-usda-sr28"
+          ],
+          "sourceLocator": "R19 NDB 20040.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf"
+          ]
+        },
+        {
+          "id": "brown-long-cooked",
+          "label": "Brown rice, long-grain — cooked (USDA)",
+          "state": "cooked",
+          "grain": "brown-long",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 202,
+          "gramsPerReferenceCup": 202,
+          "sourceIds": [
+            "R19"
+          ],
+          "sourceAnchors": [
+            "source-usda-sr28"
+          ],
+          "sourceLocator": "R19 NDB 20037.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf"
+          ]
+        },
+        {
+          "id": "brown-medium-cooked",
+          "label": "Brown rice, medium-grain — cooked (USDA)",
+          "state": "cooked",
+          "grain": "brown-medium",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 195,
+          "gramsPerReferenceCup": 195,
+          "sourceIds": [
+            "R19"
+          ],
+          "sourceAnchors": [
+            "source-usda-sr28"
+          ],
+          "sourceLocator": "R19 NDB 20041.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf"
+          ]
+        },
+        {
+          "id": "wild-raw",
+          "label": "Wild rice — uncooked (USDA)",
+          "state": "uncooked",
+          "grain": "wild",
+          "basis": "USDA household measure",
+          "sourceMeasure": "1 reported household cup",
+          "sourceGrams": 160,
+          "gramsPerReferenceCup": 160,
+          "sourceIds": [
+            "R19"
+          ],
+          "sourceAnchors": [
+            "source-usda-sr28"
+          ],
+          "sourceLocator": "R19 NDB 20088; pure wild rice, not blend.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "V",
+          "editorialStatus": "reference estimate",
+          "basisNote": "USDA household-measure estimate; actual rice mass varies.",
+          "sourceUrls": [
+            "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Package-label examples (240 mL US nutrition-label cup)",
+      "options": [
+        {
+          "id": "jasmine-label",
+          "label": "White jasmine rice — uncooked (Lundberg bulk label example)",
+          "state": "uncooked",
+          "grain": "jasmine",
+          "basis": "US nutrition-label cup (240 mL)",
+          "sourceMeasure": "1/4 dry label cup",
+          "sourceGrams": 45,
+          "gramsPerReferenceCup": 180,
+          "sourceIds": [
+            "R20"
+          ],
+          "sourceAnchors": [
+            "source-lundberg"
+          ],
+          "sourceLocator": "R20, 45 g per 1/4 label cup ×4.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "L",
+          "editorialStatus": "reference estimate",
+          "basisNote": "Named product label-derived estimate, using the 240 mL US nutrition-label cup; not an exact customary-cup measurement.",
+          "sourceUrls": [
+            "https://www.lundberg.com/pages/bulk-rice"
+          ],
+          "measurementConventionSourceId": "R04",
+          "measurementConventionSourceUrl": "https://www.fda.gov/media/133699/download#page=5"
+        },
+        {
+          "id": "basmati-label",
+          "label": "White basmati rice — uncooked (Lundberg bulk label example)",
+          "state": "uncooked",
+          "grain": "basmati",
+          "basis": "US nutrition-label cup (240 mL)",
+          "sourceMeasure": "1/4 dry label cup",
+          "sourceGrams": 45,
+          "gramsPerReferenceCup": 180,
+          "sourceIds": [
+            "R20"
+          ],
+          "sourceAnchors": [
+            "source-lundberg"
+          ],
+          "sourceLocator": "R20, same stated measure.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "L",
+          "editorialStatus": "reference estimate",
+          "basisNote": "Named product label-derived estimate, using the 240 mL US nutrition-label cup; not an exact customary-cup measurement.",
+          "sourceUrls": [
+            "https://www.lundberg.com/pages/bulk-rice"
+          ],
+          "measurementConventionSourceId": "R04",
+          "measurementConventionSourceUrl": "https://www.fda.gov/media/133699/download#page=5"
+        },
+        {
+          "id": "arborio-label",
+          "label": "Arborio rice — uncooked (Roland 72450 / 4Sisters label examples)",
+          "state": "uncooked",
+          "grain": "arborio",
+          "basis": "US nutrition-label cup (240 mL)",
+          "sourceMeasure": "1/4 dry label cup",
+          "sourceGrams": 45,
+          "gramsPerReferenceCup": 180,
+          "sourceIds": [
+            "R21",
+            "R22"
+          ],
+          "sourceAnchors": [
+            "source-roland",
+            "source-4sisters"
+          ],
+          "sourceLocator": "R21 (SKU 72450)/R22, both 45 g per 1/4 label cup ×4; current checks passed.",
+          "verifiedOn": "2026-12-11",
+          "confidence": "L",
+          "editorialStatus": "reference estimate",
+          "basisNote": "Named product label-derived estimate, using the 240 mL US nutrition-label cup; not an exact customary-cup measurement.",
+          "sourceUrls": [
+            "https://www.rolandfoods.com/product/72450-arborio-rice",
+            "https://www.4sistersrice.com/products/arborio-rice"
+          ],
+          "measurementConventionSourceId": "R04",
+          "measurementConventionSourceUrl": "https://www.fda.gov/media/133699/download#page=5"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
-  function toggleNav() {
-    const nav = document.getElementById('main-nav');
-    if (nav.style.display === 'flex') { nav.style.display = 'none'; }
-    else { nav.style.display = 'flex'; }
+(() => {
+  'use strict';
+  const dataset = JSON.parse(document.getElementById('rice-data').textContent);
+  const records = new Map(dataset.groups.flatMap(g => g.options.map(o => [o.id, Object.freeze(o)])));
+  const form = document.getElementById('riceForm');
+  const qty = document.getElementById('qtyInput');
+  const type = document.getElementById('riceType');
+  const direction = document.getElementById('riceDirection');
+  const basis = document.getElementById('riceBasis');
+  const help = document.getElementById('qty-help');
+  const label = document.getElementById('qty-label');
+  const status = document.getElementById('calcResult');
+  const message = document.getElementById('calcMessage');
+  const sourceLinks = document.getElementById('resultSources');
+  const defaultPrompt = 'Enter an amount and select Convert.';
+  const againPrompt = 'Amount or selection changed. Select Convert again.';
+  const formatError = 'Use up to six decimal places, or a fraction with a nonzero denominator. Type 1/2 for ½; use a decimal point, not a comma.';
+  const rangeError = 'Use an amount from 0 to 1,000,000; smallest positive amount is 0.000001.';
+  const limit = 1000000n, maxNumerator = 1000000000000n;
+  const ounceNumerator = 28349523125n, ounceDenominator = 1000000000n; // exact 28.349523125 g/oz
+  const groupDigits = s => s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  const integerText = n => groupDigits(n.toString());
+  function parseQuantity(input) {
+    if (input.length > 40) return {error:'Use at most 40 characters.'};
+    const s = input.trim();
+    if (!s) return {error:'Enter an amount, such as 0.5 or 1/2.'};
+    if (s.startsWith('-')) return {error:'Enter zero or a positive amount.'};
+    let n, d, display;
+    const mixed = s.match(/^([0-9]+) +([0-9]+) *\/ *([0-9]+)$/);
+    const fraction = s.match(/^([0-9]+) *\/ *([0-9]+)$/);
+    const decimal = s.match(/^(?:([0-9]+)(?:\.([0-9]{1,6}))?|\.([0-9]{1,6}))$/);
+    if (mixed || fraction) {
+      const w = mixed ? BigInt(mixed[1]) : 0n;
+      const a = BigInt(mixed ? mixed[2] : fraction[1]);
+      d = BigInt(mixed ? mixed[3] : fraction[2]);
+      if (d === 0n || (mixed && a >= d)) return {error:formatError};
+      if (w > limit || a > maxNumerator || d > limit) return {error:rangeError};
+      n = w*d+a;
+      display = (mixed ? integerText(w)+' ' : '')+integerText(a)+'/'+integerText(d);
+    } else if (decimal) {
+      const whole = BigInt(decimal[1] || '0');
+      const digits = decimal[2] || decimal[3] || '';
+      if (whole > limit) return {error:rangeError};
+      d = 10n**BigInt(digits.length);
+      n = whole*d+BigInt(digits || '0');
+      display = integerText(whole) + (digits ? '.'+digits : '');
+    } else return {error:formatError};
+    if (n > limit*d || (n > 0n && n*limit < d)) return {error:rangeError};
+    return {n,d,display};
   }
-  function toggleCat(btn) {
-    const dropdown = btn.nextElementSibling;
-    const allDropdowns = document.querySelectorAll('.nav-dropdown');
-    const allBtns = document.querySelectorAll('.nav-cat-btn');
-    allDropdowns.forEach(d => { if (d !== dropdown) d.classList.remove('open'); });
-    allBtns.forEach(b => { if (b !== btn) b.classList.remove('open'); });
-    dropdown.classList.toggle('open');
-    btn.classList.toggle('open');
+  function output(n,d,places,unit,singularUnit=unit) {
+    const scale=10n**BigInt(places);
+    if (n>0n && n*scale<d) return 'less than '+('0.'+'0'.repeat(places-1)+'1')+' '+singularUnit;
+    const scaled=n*scale, rounded=(2n*scaled+d)/(2n*d);
+    const integer=rounded/scale, rem=rounded%scale;
+    const decimals=places ? rem.toString().padStart(places,'0').replace(/0+$/,'') : '';
+    const value=integerText(integer)+(decimals?'.'+decimals:'');
+    return value+' '+(rounded===scale?singularUnit:unit);
   }
-  document.addEventListener('click', function(e) {
-    if (!e.target.closest('.nav-category') && !e.target.closest('.hamburger')) {
-      document.querySelectorAll('.nav-dropdown').forEach(d => d.classList.remove('open'));
-      document.querySelectorAll('.nav-cat-btn').forEach(b => b.classList.remove('open'));
+  function computeRaw(q,k,direction) {
+    if(direction==='forward') {
+      const g={n:q.n*k,d:q.d};
+      return {grams:g,ounces:{n:g.n*ounceDenominator,d:g.d*ounceNumerator}};
+    }
+    return {cups:{n:q.n,d:q.d*k}};
+  }
+  const names = {
+    'white-long-raw':'uncooked long-grain white rice',
+    'white-long-cooked':'cooked long-grain white rice',
+    'white-medium-cooked':'cooked medium-grain white rice',
+    'brown-long-raw':'uncooked long-grain brown rice',
+    'brown-medium-raw':'uncooked medium-grain brown rice',
+    'brown-long-cooked':'cooked long-grain brown rice',
+    'brown-medium-cooked':'cooked medium-grain brown rice',
+    'wild-raw':'uncooked wild rice',
+    'jasmine-label':'uncooked white jasmine rice, Lundberg bulk label example',
+    'basmati-label':'uncooked white basmati rice, Lundberg bulk label example',
+    'arborio-label':'uncooked Arborio rice, Roland 72450 / 4Sisters label examples'
+  };
+  function resetInvalid() {
+    [qty,type,direction].forEach(el=>el.removeAttribute('aria-invalid'));
+    qty.setAttribute('aria-describedby','qty-help riceBasis');
+    type.setAttribute('aria-describedby','riceBasis');
+    direction.removeAttribute('aria-describedby');
+  }
+  function clearResult(changed) {
+    resetInvalid();
+    status.classList.remove('is-error','has-result');
+    sourceLinks.replaceChildren();
+    if (changed && message.textContent !== againPrompt && message.textContent !== defaultPrompt) message.textContent=againPrompt;
+  }
+  function error(text,field) {
+    clearResult(false);
+    status.classList.add('is-error');
+    message.textContent=text;
+    field.setAttribute('aria-invalid','true');
+    field.setAttribute('aria-describedby', [field.getAttribute('aria-describedby'),'calcMessage'].filter(Boolean).join(' '));
+  }
+  function updateBasis() {
+    const r=records.get(type.value);
+    basis.textContent=r ? r.label+': '+r.basisNote : 'Select a named rice type and preparation.';
+  }
+  function updateDirection() {
+    const reverse=direction.value==='reverse';
+    label.textContent=reverse?'Amount (grams)':'Amount (cups)';
+    qty.placeholder=reverse?'e.g. 100 or 92.5':'e.g. 0.5 or 1/2';
+    help.textContent=reverse?'Enter grams as a decimal or fraction (e.g. 100, 92.5 or 1/2). Use a decimal point, not a comma.':'Enter cups as a decimal or fraction (e.g. 0.5, 1/2 or 1 1/2). Use a decimal point, not a comma.';
+  }
+  form.addEventListener('submit',event=>{
+    event.preventDefault();
+    if (!['forward','reverse'].includes(direction.value)) {error('Select a conversion direction and try again.',direction);return;}
+    const r=records.get(type.value);
+    if (!r) {error('Select a rice type and try again.',type);return;}
+    const q=parseQuantity(qty.value);
+    if(q.error){error(q.error,qty);return;}
+    const k=BigInt(r.gramsPerReferenceCup);
+    // Bounded exact-integer rational arithmetic: no floating-point rounding or nonfinite value.
+    const cupSingular=r.confidence==='L'?'US nutrition-label cup (240 mL)':'US measuring cup';
+    const cupPlural=r.confidence==='L'?'US nutrition-label cups (240 mL each)':'US measuring cups';
+    const context=r.confidence==='L'?' Named product label-derived estimate; not an exact customary-cup measurement.':' Estimate based on USDA household measure.';
+    clearResult(false);
+    status.classList.add('has-result');
+    const raw=computeRaw(q,k,direction.value);
+    if(direction.value==='forward'){
+      const grams=output(raw.grams.n,raw.grams.d,1,'g');
+      const ounces=output(raw.ounces.n,raw.ounces.d,2,'oz');
+      message.textContent=q.display+' '+(q.n===q.d||(q.n>0n&&q.n<q.d&&q.display.includes('/'))?cupSingular:cupPlural)+' of '+names[r.id]+' ≈ '+grams+' ('+ounces+' by weight).'+context;
+    }else{
+      const cupResult=output(raw.cups.n,raw.cups.d,3,cupPlural,cupSingular);
+      message.textContent=q.display+' g of '+names[r.id]+' ≈ '+cupResult+'.'+context;
+    }
+    const anchors=[...r.sourceAnchors, ...(r.confidence==='L'?['source-fda-cup']:[]),'source-nist-mass'];
+    for(const id of anchors){
+      const anchor=document.createElement('a');
+      anchor.href='#'+id;
+      anchor.textContent=document.getElementById(id).querySelector('a').textContent;
+      sourceLinks.appendChild(anchor);
     }
   });
+  qty.addEventListener('input',()=>clearResult(true));
+  type.addEventListener('change',()=>{updateBasis();clearResult(true);});
+  direction.addEventListener('change',()=>{qty.value='';updateDirection();clearResult(true);});
+  updateBasis();updateDirection();form.hidden=false;
+  // Responsive category disclosures; CSS owns desktop/mobile layout.
+  const nav=document.getElementById('main-nav');
+  const hamburger=document.querySelector('.hamburger');
+  const categories=[...nav.querySelectorAll('.nav-cat-btn')];
+  const mobile=matchMedia('(max-width: 600px)');
+  function closeCats(){for(const btn of categories){btn.setAttribute('aria-expanded','false');document.getElementById(btn.getAttribute('aria-controls')).classList.remove('open');}}
+  function collapseMobile(){nav.classList.remove('open');hamburger.setAttribute('aria-expanded','false');closeCats();}
+  hamburger.addEventListener('click',()=>{
+    const open=nav.classList.toggle('open');hamburger.setAttribute('aria-expanded',String(open));if(!open)closeCats();
+  });
+  categories.forEach(btn=>btn.addEventListener('click',()=>{
+    const open=btn.getAttribute('aria-expanded')!=='true';closeCats();
+    if(open){btn.setAttribute('aria-expanded','true');document.getElementById(btn.getAttribute('aria-controls')).classList.add('open');}
+  }));
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    const active=categories.find(btn=>btn.getAttribute('aria-expanded')==='true');
+    if(active){closeCats();active.focus();e.preventDefault();}
+    else if(mobile.matches&&nav.classList.contains('open')){collapseMobile();hamburger.focus();e.preventDefault();}
+  });
+  document.addEventListener('click',e=>{if(!e.target.closest('.nav-category')&&!e.target.closest('.hamburger'))closeCats();});
+  mobile.addEventListener('change',()=>{
+    const focused=nav.contains(document.activeElement);
+    const hamburgerFocused=document.activeElement===hamburger;
+    collapseMobile();
+    if(mobile.matches&&focused)hamburger.focus();
+    if(!mobile.matches&&hamburgerFocused)categories[0].focus();
+  });
+  document.documentElement.classList.add('rice-js');
+})();
 
-  function calculate() {
-    const qty = parseFloat(document.getElementById('qtyInput').value);
-    const gramsPerCup = parseFloat(document.getElementById('riceType').value);
-    const riceType = document.getElementById('riceType').options[document.getElementById('riceType').selectedIndex].text;
-    const result = document.getElementById('calcResult');
-    if (isNaN(qty) || qty < 0) { result.textContent = 'Please enter a valid number.'; result.classList.add('visible'); return; }
-    const grams = Math.round(qty * gramsPerCup);
-    const oz = Math.round(qty * gramsPerCup / 28.35 * 10) / 10;
-    result.textContent = `${qty} cup${qty !== 1 ? 's' : ''} of ${riceType} = ${grams} grams (${oz} oz)`;
-    result.classList.add('visible');
-  }
-
-  document.getElementById('qtyInput').addEventListener('keydown', function(e) { if (e.key === 'Enter') calculate(); });
 </script>
 </body>
 </html>
