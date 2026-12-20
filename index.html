@@ -8,8 +8,8 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9993181029835988"
      crossorigin="anonymous"></script>
   
-  <title>MeasureUpNow Converters | Kitchen Calculators and Portion Divider</title>
-  <meta name="description" content="Divide a batch into equal servings with exact cup fractions and spoon measures. Explore US kitchen conversions by ingredient or unit." />
+  <title>MeasureUpNow Converters | Kitchen and Distance Calculators</title>
+  <meta name="description" content="Divide a batch into equal servings with exact cup fractions and spoon measures. Convert US kitchen measures or switch between miles and kilometers." />
   <link rel="canonical" href="https://www.measureupnow.com/" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
@@ -19,7 +19,7 @@
     "@type": "WebSite",
     "name": "MeasureUpNow",
     "url": "https://www.measureupnow.com",
-    "description": "Divide a batch into equal servings with exact cup fractions and spoon measures. Explore US kitchen conversions by ingredient or unit."
+    "description": "Divide a batch into equal servings with exact cup fractions and spoon measures. Convert US kitchen measures or switch between miles and kilometers."
   }
   </script>
 
@@ -58,16 +58,16 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
 <section class="ask">
 <h1>What would you like to convert?</h1>
 <form id="quick-form" novalidate>
-<label for="quick-question">Ask a kitchen question</label>
+<label for="quick-question">Ask a conversion question</label>
 <div class="pair"><input id="quick-question" type="text" placeholder="3 cups of rice to grams" maxlength="96" aria-describedby="supported"><button>Convert</button></div>
 </form>
-<p id="supported">Try rice, US liquid measures or oven temperatures. Include the amount and both units.</p>
-<div id="quick-examples"><span>Try</span> <button type="button">3 cups of rice to grams</button> <button type="button">350°F to °C</button> <button type="button">5 miles to km</button></div>
+<p id="supported">Try rice, US liquid measures, oven temperatures or distances in miles, kilometers, feet, inches, meters and centimeters. Include the amount and both units.</p>
+<div id="quick-examples"><span>Try</span> <button type="button">3 cups of rice to grams</button> <button type="button">350°F to °C</button> <button type="button">5 miles to km</button> <button type="button">12 inches to feet</button></div>
 <p id="quick-result" role="status" aria-atomic="true"></p>
-<a id="quick-tool" href="#kitchen">Find a calculator</a>
+<a id="quick-tool" href="#categories">Find a calculator</a>
 </section>
 <h2>Browse by category</h2>
-<div id="categories"><a href="#kitchen"><strong>Kitchen</strong>31 calculators →</a><div class="planned"><strong>Length &amp; Distance</strong>Coming soon</div><div class="planned"><strong>Weight &amp; Mass</strong>Coming soon</div><div class="planned"><strong>Volume &amp; Capacity</strong>Coming soon</div></div>
+<div id="categories" tabindex="-1"><a href="#kitchen"><strong>Kitchen</strong>31 calculators →</a><a href="/miles-to-kilometers"><strong>Length &amp; Distance</strong>Miles, kilometers and 4 more units →</a><div class="planned"><strong>Weight &amp; Mass</strong>Coming soon</div><div class="planned"><strong>Volume &amp; Capacity</strong>Coming soon</div></div>
 <h2>Kitchen shortcuts</h2>
 <p class="shortcuts"><a href="#portions">Divide cups into servings</a><a href="/grams-in-a-cup-of-rice">Rice cups to grams</a><a href="/cups-to-gallons">Cups to gallons</a></p>
 <section id="portions" aria-labelledby="portion-title">
@@ -401,7 +401,7 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="site-name-footer">MeasureUpNow</div>
-      <p>Free kitchen measurement converters for home cooks and bakers worldwide.</p>
+      <p>Free calculators for everyday measurements.</p>
     </div>
     <div class="footer-links">
       <h4>Converters</h4>
@@ -413,7 +413,7 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2026 MeasureUpNow.com — Free Kitchen Measurement Converters</span>
+    <span>© 2026 MeasureUpNow.com — Measurement Converters</span>
     <span><a href="/privacy-policy">Privacy Policy</a> · <a href="/about">About</a> · <a href="mailto:measureupnow01@gmail.com">Contact</a></span>
   </div>
 </footer>
@@ -425,39 +425,62 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
 <script>(() => {
   const el = id => document.getElementById(id);
   const question = el('quick-question'), result = el('quick-result'), more = el('quick-tool');
-  function show(answer, path='#kitchen', label='Find a calculator') {
+  function show(answer, path='#categories', label='Find a calculator') {
     result.textContent = answer;
     more.href = path;
     more.textContent = label;
   }
-  function ask() {
-    const q=question.value.trim().toLowerCase().replace(/\s+/g,' ').replace(/°/g,'');
-    const match=/^(-?(?:\d{1,6}(?:\.\d{1,6})?|\d{1,4}\/\d{1,4}))\s*([a-z][a-z ]*)$/.exec(q);
-    if (!match) return show('Browse the Kitchen directory for a full tool, or enter a number and both units.');
-    const [a,b='1']=match[1].split('/');
-    const x=Number(a)/Number(b), units=match[2];
-    if (!Number.isFinite(x)) return show('Use a fraction with a nonzero denominator.');
-    const fmt = n => Number(n.toPrecision(7));
-    const temp=/^(f|fahrenheit|c|celsius) to (f|fahrenheit|c|celsius)$/.exec(units);
-    if (temp && temp[1][0]!==temp[2][0]) {
-      const f=temp[1][0]==='f';
-      return show('About '+fmt(f?(x-32)*5/9:x*9/5+32)+(f?' °C':' °F'),f?'/fahrenheit-to-celsius':'/celsius-to-fahrenheit','Open the temperature calculator');
+  function quickAnswer(text) {
+    const query = text.trim().toLowerCase().replace(/\s+/g,' ');
+    const parts = /^(-?(?:\d{1,6}(?:\.\d{1,6})?|\d{1,4}\/\d{1,4}))\s*([a-z°][a-z° ]*)$/.exec(query);
+    if (!parts) return ['Browse the category directory for a full tool, or enter a number and both units.'];
+    const [top,bottom='1'] = parts[1].split('/');
+    const value = Number(top)/Number(bottom);
+    if (!Number.isFinite(value)) return ['Use a fraction with a nonzero denominator.'];
+    const units = parts[2];
+    const compact = n => Number(n.toPrecision(7));
+    const temperature = /^(?:° ?)?(f|fahrenheit|c|celsius) to (?:° ?)?(f|fahrenheit|c|celsius)$/.exec(units);
+    if (temperature && temperature[1][0] !== temperature[2][0]) {
+      const toC = temperature[1][0] === 'f';
+      return ['About '+compact(toC?(value-32)*5/9:value*9/5+32)+(toC?' °C':' °F'),
+        toC?'/fahrenheit-to-celsius':'/celsius-to-fahrenheit','Open the temperature calculator'];
     }
-    if (x<0) return show('Use zero or a positive quantity for volume, weight or distance.');
-    if (/^miles? to (km|kilometers?)$/.test(units)) return show('About '+fmt(x*1.609344)+' km. One mile is 1.609344 km.','#kitchen','Browse Kitchen');
-    const rice='/grams-in-a-cup-of-rice';
-    if (/^(?:us )?cups? (?:of )?rice to (?:g|grams?)$/.test(units)) return show('About '+fmt(x*185)+' g for uncooked long-grain white rice, using US cups.','/grams-in-a-cup-of-rice','Choose another rice or preparation');
-    if (/^(?:g|grams?) (?:of )?rice to (?:us )?cups?$/.test(units)) return show('About '+fmt(x/185)+' US '+(x===185?'cup':'cups')+' of uncooked long-grain white rice.',rice,'Open the rice calculator');
-    if (/\brice\b/.test(units)) return show('Choose the type and preparation of rice for this conversion.',rice,'Choose a rice type');
-    if (/^(?:cups? to (?:grams?|g)|(?:grams?|g) to cups?)$/.test(units)) return show('Which ingredient are you measuring? Choose one to convert cups and grams.','/grams-in-a-cup','Choose an ingredient');
-    const vol=/^(?:us )?(cup|pint|gallon|quart|tablespoon|teaspoon)s? to (?:us )?(cup|pint|gallon|quart|tablespoon|teaspoon)s?$/.exec(units);
-    if (vol) {
-      const k={cup:48,pint:96,gallon:768,quart:192,tablespoon:3,teaspoon:1};
-      const v=fmt(x*k[vol[1]]/k[vol[2]]);
-      return show('About '+v+' US '+vol[2]+(v===1?'':'s')+'.','/cups-to-gallons#convert-volume','Open the volume calculator');
+    if (units.includes('°')) return ['Use a degree sign only before a temperature unit, as in 350°F to °C.'];
+    if (value < 0) return ['Use zero or a positive quantity for volume, weight or distance.'];
+    // Only fixed unit codes can enter the destination fragment.
+    const lengths = [
+      ['mi',16093440,/^(mi|miles?)$/], ['km',10000000,/^(km|kilomet(er|re)s?)$/],
+      ['ft',3048,/^(ft|feet|foot)$/], ['in',254,/^(in|inch|inches)$/],
+      ['m',10000,/^(m|met(er|re)s?)$/], ['cm',100,/^(cm|centimet(er|re)s?)$/]
+    ];
+    const pair = units.split(' to ');
+    if (pair.length === 2) {
+      const [source,target] = pair.map(word => lengths.find(row => row[2].test(word)));
+      if (source && target && source !== target) {
+        const answer = compact(value*source[1]/target[1]);
+        const suffix = target[0]==='ft' ? (answer===1?'foot':'feet') : target[0]==='in' ? (answer===1?'inch':'inches') : target[0];
+        const note = [source[0],target[0]].sort().join() === 'km,mi' ? ' One mile is 1.609344 km.' : '';
+        return ['About '+answer+' '+suffix+'.'+note,
+          '/miles-to-kilometers#'+source[0]+'-to-'+target[0],'Open the distance calculator'];
+      }
     }
-    show('Try the Kitchen directory for this question. Include both units and the ingredient for weights.');
+    const rice = '/grams-in-a-cup-of-rice';
+    if (/^(us )?cups? (of )?rice to (g|grams?)$/.test(units))
+      return ['About '+compact(value*185)+' g for uncooked long-grain white rice, using US cups.',rice,'Choose another rice or preparation'];
+    if (/^(g|grams?) (of )?rice to (us )?cups?$/.test(units))
+      return ['About '+compact(value/185)+' US '+(value===185?'cup':'cups')+' of uncooked long-grain white rice.',rice,'Open the rice calculator'];
+    if (/\brice\b/.test(units)) return ['Choose the type and preparation of rice for this conversion.',rice,'Choose a rice type'];
+    if (/^(cups? to (grams?|g)|(grams?|g) to cups?)$/.test(units))
+      return ['Which ingredient are you measuring? Choose one to convert cups and grams.','/grams-in-a-cup','Choose an ingredient'];
+    const liquid = /^(?:us )?(cup|pint|gallon|quart|tablespoon|teaspoon)s? to (?:us )?(cup|pint|gallon|quart|tablespoon|teaspoon)s?$/.exec(units);
+    if (liquid) {
+      const teaspoons = {cup:48,pint:96,gallon:768,quart:192,tablespoon:3,teaspoon:1};
+      const answer = compact(value*teaspoons[liquid[1]]/teaspoons[liquid[2]]);
+      return ['About '+answer+' US '+liquid[2]+(answer===1?'':'s')+'.','/cups-to-gallons#convert-volume','Open the volume calculator'];
+    }
+    return ['Browse the directory for a calculator. Include both units and the ingredient for food weights.','#categories','Browse categories'];
   }
+  function ask() { show(...quickAnswer(question.value)); }
   question.addEventListener('input',()=>show(''));
   el('quick-form').addEventListener('submit',event=>{event.preventDefault();ask()});
   el('quick-examples').querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{question.value=button.textContent;ask()}));
@@ -554,11 +577,51 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
       menuButton.focus();
     }
   });
-  function dismiss(event) {
-    if (!nav.contains(event.target) && !menuButton.contains(event.target)) closeNav();
+  // Keep the stacked menu in place through a press, including long holds.
+  let outsidePress = null;
+  function outsideMenu(target) {
+    return !nav.contains(target) && !menuButton.contains(target);
   }
-  document.addEventListener('click', dismiss);
-  document.addEventListener('focusin', dismiss);
+  function finishPress() {
+    const press = outsidePress;
+    outsidePress = null;
+    if (!press) return;
+    clearTimeout(press.timer);
+    if (press.focused) closeNav();
+  }
+  document.addEventListener('pointerdown', event => {
+    finishPress();
+    if (event.isTrusted && event.isPrimary && event.button === 0 &&
+        compactMenu.matches && nav.classList.contains('open') && outsideMenu(event.target)) {
+      outsidePress = {target:event.target, id:event.pointerId, focused:false};
+    }
+  }, true);
+  document.addEventListener('pointerup', event => {
+    if (!outsidePress) return;
+    if (event.pointerId !== outsidePress.id || event.target !== outsidePress.target) {
+      finishPress();
+      return;
+    }
+    // Touch browsers can focus the field after pointerup but before click.
+    outsidePress.timer = setTimeout(finishPress, 450);
+  }, true);
+  document.addEventListener('pointercancel', finishPress, true);
+  document.addEventListener('keydown', finishPress, true);
+  window.addEventListener('blur', finishPress);
+  document.addEventListener('focusin', event => {
+    if (outsidePress && outsidePress.target === event.target &&
+        compactMenu.matches && nav.classList.contains('open')) {
+      outsidePress.focused = true;
+      return;
+    }
+    finishPress();
+    if (outsideMenu(event.target)) closeNav();
+  });
+  document.addEventListener('click', event => {
+    const pending = outsidePress && outsidePress.focused;
+    finishPress();
+    if (!pending && outsideMenu(event.target)) closeNav();
+  });
   // A floating dropdown must not cover the next keyboard target.
   nav.addEventListener('focusin', event => {
     // In the stacked menu, let the click finish before collapsing content above it.
