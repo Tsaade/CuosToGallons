@@ -128,7 +128,37 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
       button.setAttribute('aria-expanded', 'true');
     }
   }
-  window.matchMedia('(max-width: 600px)').addEventListener('change', closeNav);
+  const compactMenu = window.matchMedia('(max-width: 600px)');
+  const directoryLink = document.querySelector('.hub-link');
+  let wasCompact = compactMenu.matches;
+  let lastMenuFocus = null;
+  let returnCategory = groups[0];
+
+  function menuTarget(node) {
+    return node === menuButton || node === directoryLink || nav.contains(node);
+  }
+  document.addEventListener('focusin', event => {
+    lastMenuFocus = menuTarget(event.target) ? event.target : null;
+    const group = lastMenuFocus && lastMenuFocus.closest('.nav-category');
+    if (group) returnCategory = group.querySelector('.nav-cat-btn');
+  });
+  document.addEventListener('focusout', event => {
+    // Some browsers blur the newly hidden control before firing the media query.
+    if (event.target === lastMenuFocus && compactMenu.matches === wasCompact) lastMenuFocus = null;
+  });
+  compactMenu.addEventListener('change', event => {
+    const active = document.activeElement;
+    const previous = active === document.body ? lastMenuFocus : active;
+    const restore = previous && menuTarget(previous);
+    wasCompact = event.matches;
+    lastMenuFocus = null;
+    closeNav();
+    if (restore) {
+      const target = event.matches ? menuButton : returnCategory;
+      target.focus();
+      lastMenuFocus = document.activeElement === target ? target : null;
+    }
+  });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
     const current = groups.find(button => button.classList.contains('open'));
@@ -145,5 +175,13 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
   }
   document.addEventListener('click', dismiss);
   document.addEventListener('focusin', dismiss);
+  // A floating dropdown must not cover the next keyboard target.
+  nav.addEventListener('focusin', event => {
+    // In the stacked menu, let the click finish before collapsing content above it.
+    if (window.matchMedia('(max-width: 600px)').matches && !event.target.matches(':focus-visible')) return;
+    const next = event.target.closest('.nav-category');
+    const current = groups.find(button => button.classList.contains('open'));
+    if (next && current && !next.contains(current)) closeGroups();
+  });
 </script></body>
 </html>
