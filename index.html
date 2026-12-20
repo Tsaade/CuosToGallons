@@ -51,7 +51,7 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
 <nav class="nav-wrap" id="main-nav" aria-label="Kitchen converters"><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-0" aria-expanded="false" onclick="toggleCat(this)">Cups</button><div class="nav-dropdown" id="topics-0"><a href="/cups-to-gallons">Cups to Gallons</a><a href="/cups-in-a-quart">Cups in a Quart</a><a href="/cups-in-a-pint">Cups in a Pint</a><a href="/ml-in-a-cup">Milliliters to Cups</a></div></div><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-1" aria-expanded="false" onclick="toggleCat(this)">Spoons</button><div class="nav-dropdown" id="topics-1"><a href="/teaspoons-in-a-tablespoon">Teaspoons to Tablespoons</a><a href="/tablespoons-in-a-cup">Tablespoons to Cups</a><a href="/teaspoons-in-a-cup">Teaspoons in a Cup</a><a href="/tablespoons-in-a-gallon">Tablespoons in a Gallon</a><a href="/ml-in-a-teaspoon">ml in a Teaspoon</a><a href="/ml-in-a-tablespoon">ml in a Tablespoon</a></div></div><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-2" aria-expanded="false" onclick="toggleCat(this)">Ingredients</button><div class="nav-dropdown" id="topics-2"><a href="/butter-sticks-to-cups">Butter Sticks to Cups</a><a href="/grams-in-a-cup-of-sugar">Grams in a Cup of Sugar</a><a href="/grams-in-a-cup-of-flour">Grams in a Cup of Flour</a><a href="/grams-in-a-cup-of-butter">Grams in a Cup of Butter</a><a href="/grams-in-a-cup-of-honey">Grams in a Cup of Honey</a><a href="/grams-in-a-cup-of-rice">Grams in a Cup of Rice</a><a href="/grams-in-a-cup-of-oats">Grams in a Cup of Oats</a></div></div><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-3" aria-expanded="false" onclick="toggleCat(this)">Fluid ounces</button><div class="nav-dropdown" id="topics-3"><a href="/ounces-in-a-cup">Ounces to Cups</a><a href="/ounces-in-a-gallon">Ounces in a Gallon</a><a href="/ounces-in-a-liter">Ounces in a Liter</a><a href="/ounces-in-a-cup-of-water">Ounces in a Cup of Water</a><a href="/ounces-in-a-pint">Ounces in a Pint</a></div></div><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-4" aria-expanded="false" onclick="toggleCat(this)">Weight</button><div class="nav-dropdown" id="topics-4"><a href="/grams-in-a-cup">Grams to Cups</a><a href="/ounces-in-a-pound">Ounces in a Pound</a><a href="/grams-to-ounces">Grams to Ounces</a><a href="/grams-in-a-tablespoon">Grams in a Tablespoon</a><a href="/pounds-to-kilograms">Pounds to Kilograms</a><a href="/kilograms-to-pounds">Kilograms to Pounds</a></div></div><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-5" aria-expanded="false" onclick="toggleCat(this)">Temperature</button><div class="nav-dropdown" id="topics-5"><a href="/celsius-to-fahrenheit">Celsius to Fahrenheit</a><a href="/fahrenheit-to-celsius">Fahrenheit to Celsius</a></div></div><div class="nav-category"><button type="button" class="nav-cat-btn" aria-controls="topics-6" aria-expanded="false" onclick="toggleCat(this)">Liters</button><div class="nav-dropdown" id="topics-6"><a href="/liters-in-a-gallon">Liters in a Gallon</a></div></div></nav></header>
 
 <div hidden class="ad-bar" style="display:none">
-  <div class="ad-slot ad-top">Advertisement</div>
+  <div hidden class="ad-slot ad-top">Advertisement</div>
 </div>
 
 <main id="main-content" tabindex="-1">
@@ -78,7 +78,7 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
       <input type="text" id="total" value="1 1/2" maxlength="32" required aria-describedby="formats">
     </label>
     <label>Servings
-      <input type="number" id="shares" min="1" max="1000" step="1" value="4" required>
+      <input type="number" id="shares" inputmode="numeric" min="1" max="1000" step="1" value="4" required>
     </label>
     <button type="submit">Divide cups</button>
   </form>
@@ -392,7 +392,7 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
   </div>
 
   <div hidden style="display:none">
-    <div class="ad-slot ad-bottom">Advertisement</div>
+    <div hidden class="ad-slot ad-bottom">Advertisement</div>
   </div>
 
 </main>
@@ -512,7 +512,37 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
       button.setAttribute('aria-expanded', 'true');
     }
   }
-  window.matchMedia('(max-width: 600px)').addEventListener('change', closeNav);
+  const compactMenu = window.matchMedia('(max-width: 600px)');
+  const directoryLink = document.querySelector('.hub-link');
+  let wasCompact = compactMenu.matches;
+  let lastMenuFocus = null;
+  let returnCategory = groups[0];
+
+  function menuTarget(node) {
+    return node === menuButton || node === directoryLink || nav.contains(node);
+  }
+  document.addEventListener('focusin', event => {
+    lastMenuFocus = menuTarget(event.target) ? event.target : null;
+    const group = lastMenuFocus && lastMenuFocus.closest('.nav-category');
+    if (group) returnCategory = group.querySelector('.nav-cat-btn');
+  });
+  document.addEventListener('focusout', event => {
+    // Some browsers blur the newly hidden control before firing the media query.
+    if (event.target === lastMenuFocus && compactMenu.matches === wasCompact) lastMenuFocus = null;
+  });
+  compactMenu.addEventListener('change', event => {
+    const active = document.activeElement;
+    const previous = active === document.body ? lastMenuFocus : active;
+    const restore = previous && menuTarget(previous);
+    wasCompact = event.matches;
+    lastMenuFocus = null;
+    closeNav();
+    if (restore) {
+      const target = event.matches ? menuButton : returnCategory;
+      target.focus();
+      lastMenuFocus = document.activeElement === target ? target : null;
+    }
+  });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
     const current = groups.find(button => button.classList.contains('open'));
@@ -529,5 +559,13 @@ main{padding:1.4rem 0 3rem}main>p,main>ul,main>ol,.hero-sub,.assumption-note{max
   }
   document.addEventListener('click', dismiss);
   document.addEventListener('focusin', dismiss);
+  // A floating dropdown must not cover the next keyboard target.
+  nav.addEventListener('focusin', event => {
+    // In the stacked menu, let the click finish before collapsing content above it.
+    if (window.matchMedia('(max-width: 600px)').matches && !event.target.matches(':focus-visible')) return;
+    const next = event.target.closest('.nav-category');
+    const current = groups.find(button => button.classList.contains('open'));
+    if (next && current && !next.contains(current)) closeGroups();
+  });
 </script></body>
 </html>
