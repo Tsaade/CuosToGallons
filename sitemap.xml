@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.measureupnow.com/</loc>
-    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.measureupnow.com/cups-to-gallons</loc>
@@ -164,5 +163,26 @@
   </url>
   <url>
     <loc>https://www.measureupnow.com/net-weight</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/volume-and-capacity</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/rectangular-container-volume</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/cylindrical-container-volume</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/volume-converter</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/swimming-pool-volume</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/soil-and-mulch</loc>
+  </url>
+  <url>
+    <loc>https://www.measureupnow.com/concrete-volume</loc>
   </url>
 </urlset>
