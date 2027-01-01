@@ -66,6 +66,26 @@ body[data-category] .weight-box label{display:block;font-weight:650}
 .weight-answer:empty{margin:0}
 @media(forced-colors:active){body[data-category] :is(input,select,button){border:2px solid ButtonText}body[data-category] .site-links a[aria-current]{text-decoration:underline}}
 </style>
+<style>
+#recipe-scale{margin-block:1.5rem;padding:clamp(.85rem,3vw,2rem);scroll-margin-top:6rem}
+#recipe-scale p{max-width:70ch}
+#rs-form input:focus,#rs-form select:focus,#rs-form button:focus{
+  outline:3px solid #15374d!important;
+  outline-offset:3px;
+  box-shadow:0 0 0 3px white;
+}
+@media (forced-colors:active){
+  #rs-form input:focus,#rs-form select:focus,#rs-form button:focus{outline-color:Highlight!important}
+}
+.rs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem 1.2rem}
+.rs-grid label{min-width:0;font-weight:650}
+.rs-grid input,.rs-grid select{display:block;font-weight:400}
+.rs-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1rem}
+.rs-actions button[type=reset]{background:white;color:#713218}
+#rs-message{font-size:1.1rem;font-weight:650;overflow-wrap:anywhere}
+#rs-message:not(:empty){padding:.8rem;border-left:4px solid currentColor}
+#rs-message[data-error=true]{color:#942c13}
+</style>
 </head>
 <body data-category="kitchen">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -80,7 +100,7 @@ body[data-category] .weight-box label{display:block;font-weight:650}
 <div id="quick-examples"><span>Try</span> <button type="button">3 cups of rice to grams</button> <button type="button">350°F to °C</button> <button type="button">5 miles to km</button> <button type="button">12 inches to feet</button> <button type="button">5 ft 8 in to cm</button> <button type="button">16 oz to lb</button></div>
 <p id="quick-result" role="status" aria-atomic="true"></p>
 <a id="quick-tool" href="/#categories">Find a calculator</a>
-</section><div class="topic-links"><a href="#converters">Search all 31</a><a href="#portions">Divide portions</a><a href="/grams-in-a-cup-of-rice">Rice calculator</a></div>  <section id="kitchen"><h2>Browse by measurement</h2><p>Browse by measurement or find a recipe ingredient. US customary measures are used unless labeled otherwise. Ingredient weights are estimates.</p>
+</section><div class="topic-links"><a href="#converters">Search all 31</a><a href="#recipe-scale">Scale a recipe</a><a href="#portions">Divide portions</a><a href="/grams-in-a-cup-of-rice">Rice calculator</a></div>  <section id="kitchen"><h2>Browse by measurement</h2><p>Browse by measurement or find a recipe ingredient. US customary measures are used unless labeled otherwise. Ingredient weights are estimates.</p>
 <div class="group-menu"><details class="group-links"><summary>Cups</summary><a href="/cups-to-gallons">Cups to Gallons</a><a href="/cups-in-a-quart">Cups in a Quart</a><a href="/cups-in-a-pint">Cups in a Pint</a><a href="/ml-in-a-cup">Milliliters to Cups</a></details><details class="group-links"><summary>Spoons</summary><a href="/teaspoons-in-a-tablespoon">Teaspoons to Tablespoons</a><a href="/tablespoons-in-a-cup">Tablespoons to Cups</a><a href="/teaspoons-in-a-cup">Teaspoons in a Cup</a><a href="/tablespoons-in-a-gallon">Tablespoons in a Gallon</a><a href="/ml-in-a-teaspoon">ml in a Teaspoon</a><a href="/ml-in-a-tablespoon">ml in a Tablespoon</a></details><details class="group-links"><summary>Ingredients</summary><a href="/butter-sticks-to-cups">Butter Sticks to Cups</a><a href="/grams-in-a-cup-of-sugar">Grams in a Cup of Sugar</a><a href="/grams-in-a-cup-of-flour">Grams in a Cup of Flour</a><a href="/grams-in-a-cup-of-butter">Grams in a Cup of Butter</a><a href="/grams-in-a-cup-of-honey">Grams in a Cup of Honey</a><a href="/grams-in-a-cup-of-rice">Grams in a Cup of Rice</a><a href="/grams-in-a-cup-of-oats">Grams in a Cup of Oats</a></details><details class="group-links"><summary>Fluid ounces</summary><a href="/ounces-in-a-cup">Ounces to Cups</a><a href="/ounces-in-a-gallon">Ounces in a Gallon</a><a href="/ounces-in-a-liter">Ounces in a Liter</a><a href="/ounces-in-a-cup-of-water">Ounces in a Cup of Water</a><a href="/ounces-in-a-pint">Ounces in a Pint</a></details><details class="group-links"><summary>Weight</summary><a href="/grams-in-a-cup">Grams to Cups</a><a href="/ounces-in-a-pound">Ounces in a Pound</a><a href="/grams-to-ounces">Grams to Ounces</a><a href="/grams-in-a-tablespoon">Grams in a Tablespoon</a><a href="/pounds-to-kilograms">Pounds to Kilograms</a><a href="/kilograms-to-pounds">Kilograms to Pounds</a></details><details class="group-links"><summary>Temperature</summary><a href="/celsius-to-fahrenheit">Celsius to Fahrenheit</a><a href="/fahrenheit-to-celsius">Fahrenheit to Celsius</a></details><details class="group-links"><summary>Liters</summary><a href="/liters-in-a-gallon">Liters in a Gallon</a></details></div>
 <div id="converters"><label for="directory-search">Find a calculator</label><input type="search" id="directory-search" placeholder="Try rice or cups">
 <div class="controls"><button id="featured" aria-pressed="true">Featured</button><button id="all-tools" aria-pressed="false">All 31</button><button id="directory-reset">Reset</button></div>
@@ -303,6 +323,31 @@ body[data-category] .weight-box label{display:block;font-weight:650}
       <span class="card-link">Open converter</span>
     </a>
   </div>
+</section>
+<section id="recipe-scale" class="guide" aria-labelledby="rs-title">
+  <h2 id="rs-title">Scale a recipe</h2>
+  <p>Enter one ingredient at a time. Keep the two serving amounts in place as you work down your recipe. Each amount is multiplied by the target yield divided by the original yield. The unit stays the same. For a batch multiplier, enter 1 as the original yield and the multiplier as the target.</p>
+  <form id="rs-form" novalidate>
+    <p id="rs-help">Use positive amounts up to 10,000. Enter a whole number, a decimal with up to six places, a fraction like 3/4 or a mixed number like 1 1/2. You can also enter ½, ¼, ¾, thirds and eighths as fraction symbols. Use up to five digits per whole number or fraction part and 32 characters per entry.</p>
+    <div class="rs-grid">
+      <label>Original servings or batches<input id="rs-from" type="text" required value="4" aria-describedby="rs-help rs-message"></label>
+      <label>Target servings or batches<input id="rs-to" type="text" required value="6" aria-describedby="rs-help rs-message"></label>
+      <label>Original ingredient amount<input id="rs-amount" type="text" required value="1" aria-describedby="rs-help rs-message"></label>
+      <label>Ingredient unit<select id="rs-unit">
+        <option>US cups</option><option>tbsp</option><option>tsp</option><option>g</option><option>kg</option><option>mL</option><option>L</option><option>oz by weight</option><option>US fl oz</option><option>pieces</option>
+      </select></label>
+    </div>
+    <div class="rs-actions"><button type="submit">Scale ingredient</button><button type="reset">Reset</button></div>
+    <p id="rs-message" role="status" aria-atomic="true"></p>
+  </form>
+  <h3>From four servings to six</h3>
+  <p>Six divided by four gives a multiplier of 1 1/2. A recipe calling for 1 US cup of flour now needs 1 1/2 cups. Change the ingredient amount to 3/4 for the milk and scale again. You’ll get 1 1/8 US cups, which you can measure as 1 cup plus 2 US tablespoons.</p>
+  <p>For half a batch, set the yields to 1 and 1/2. Two eggs become one. When you get a fraction of an egg, beat the egg first and weigh the share you need. Check pan depth separately and follow the recipe’s doneness cues. Oven temperature and cooking time do not scale with servings.</p>
+  <h3>Weigh the flour without the bowl</h3>
+  <p>If your recipe specifies 120 g per cup, the larger batch needs 180 g. Use the weight from your recipe or flour label when it differs. Put the empty bowl on the scale, press tare and wait for 0 g. Spoon in flour until the display reads 180 g.</p>
+  <p>Forgot to tare? If the empty bowl weighs 420 g and the loaded bowl weighs 600 g, subtract 420 from 600. The flour weighs 180 g. Taring the loaded bowl would erase that reading.</p>
+  <h3>Is a 32 US fl oz bottle enough for a liter?</h3>
+  <p>Doubling 500 mL gives 1,000 mL. A full 32 US fl oz bottle supplies about 946 mL. Add about 54 mL in a graduated measure to reach one liter. Check the label for fluid ounces first. Ounces by weight measure mass, so the same calculation won’t work for them.</p>
 </section>
 <section id="portions" aria-labelledby="portion-title">
   <h2 id="portion-title">Divide cups into equal servings</h2>
@@ -594,6 +639,98 @@ function askVolume(q){
   el('directory-reset').onclick=()=>{search.value='';refresh(false);search.focus()};
   search.addEventListener('input',()=>refresh(false));
   refresh(true);
+})();
+</script>
+<script>
+(() => {
+  'use strict';
+  // Keep fractions exact, including the decimal inputs.
+  function quantity(raw) {
+    if (raw.length > 32) return null;
+    const glyph = {'½':'1/2','¼':'1/4','¾':'3/4','⅓':'1/3','⅔':'2/3','⅛':'1/8','⅜':'3/8','⅝':'5/8','⅞':'7/8'};
+    const s = raw.trim().replace(/[½¼¾⅓⅔⅛⅜⅝⅞]$/, ch => ' '+glyph[ch]).trim();
+    const frac = /^(?:(\d{1,5}) +)?(\d{1,5})\/(\d{1,5})$/.exec(s);
+    let n, d;
+    if (frac) {
+      d = BigInt(frac[3]);
+      const top = BigInt(frac[2]);
+      if (!d || (frac[1] && top >= d)) return null;
+      n = BigInt(frac[1] || 0) * d + top;
+    } else {
+      if (!/^(?:\d{1,5}(?:\.\d{1,6})?|\.\d{1,6})$/.test(s)) return null;
+      d = 10n ** BigInt((s.split('.')[1] || '').length);
+      n = BigInt(s.replace('.', ''));
+    }
+    return n > 0n && n <= 10000n * d ? [n,d] : null;
+  }
+
+  function mixed(n,d) {
+    let a=n, b=d;
+    while (b) [a,b] = [b,a%b];
+    const whole = n/d;
+    if (!(n%d)) return String(whole);
+    return (whole ? whole+' ' : '') + String((n%d)/a) + '/' + String(d/a);
+  }
+
+  function scale([a,b],[c,d],[e,f]) {
+    return [mixed(c*b,d*a),mixed(e*c*b,f*d*a)];
+  }
+
+  const el = id => document.getElementById('rs-'+id);
+  const form = el('form'), message = el('message');
+  const fields = ['from','to','amount'].map(el);
+  // Move only a newly obscured control when the available height shrinks.
+  const viewport = window.visualViewport;
+  const viewHeight = () => viewport ? viewport.height : window.innerHeight;
+  let previousHeight = viewHeight();
+  function keepControlVisible() {
+    const height = viewHeight();
+    const before = previousHeight;
+    previousHeight = height;
+    const control = document.activeElement;
+    if (height >= before || !form.contains(control) || (viewport && viewport.scale !== 1)) return;
+    const box = control.getBoundingClientRect();
+    const top = viewport ? viewport.offsetTop : 0;
+    if (box.top < top || box.bottom > top + before || box.height + 20 > height) return;
+    const covered = box.bottom - (top + height);
+    if (covered > 0) window.scrollBy({top: Math.ceil(covered + 10), behavior: 'instant'});
+  }
+  (viewport || window).addEventListener('resize', keepControlVisible);
+  function clear() {
+    fields.forEach(field => field.removeAttribute('aria-invalid'));
+    message.textContent = '';
+    message.dataset.error = 'false';
+  }
+  for (const event of ['input','change','reset']) form.addEventListener(event,clear);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    clear();
+    const values = fields.map(field => quantity(field.value));
+    const bad = values.indexOf(null);
+    if (bad !== -1) {
+      message.dataset.error = 'true';
+      message.textContent = 'Check the '+['original yield','target yield','ingredient amount'][bad]+'. Use a positive number up to 10,000 in one of the formats above. Fractions need a nonzero denominator and the fractional part of a mixed number must be less than one.';
+      fields[bad].setAttribute('aria-invalid','true');
+      const field = fields[bad];
+      field.focus();
+      // Reveal the label and full ring once on error, without following later scrolling.
+      const labelBox = field.closest('label').getBoundingClientRect();
+      const box = field.getBoundingClientRect();
+      const top = viewport ? viewport.offsetTop : 0;
+      const height = viewHeight();
+      const start = Math.min(labelBox.top, box.top - 6) - 4;
+      const end = box.bottom + 10;
+      if (end - start <= height) {
+        if (start < top) window.scrollBy({top: Math.floor(start - top), behavior: 'instant'});
+        else if (end > top + height) window.scrollBy({top: Math.ceil(end - top - height), behavior: 'instant'});
+      }
+      return;
+    }
+    const [factor,result] = scale(...values);
+    const unit = el('unit').value;
+    const label = result === '1' ? unit.replace('cups','cup').replace('pieces','piece') : unit;
+    message.textContent = 'Scaled amount\u2002'+result+' '+label+' · Multiplier\u2002'+factor+'×';
+  });
 })();
 </script>
 </body></html>
